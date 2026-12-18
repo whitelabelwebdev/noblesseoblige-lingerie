@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luna Bralette Duck Egg | Noblesse Oblige Lingerie (concept)</title><meta name="description" content="Redesigned product page concept for the Luna Bralette in Duck Egg.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF8F3;--ink:#1d2424;--mut:#66706f;--line:#E7E0D6;--duck:#A9D0CA;--duck-l:#E4F0ED;--deep:#1F4F50;--deep-d:#163a3b;--blush:#F0E3DA;--gold:#B58B4C;--star:#C79A3B;--ok:#2f7d5b;--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:.2px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+.sample-note{background:#FFF6DC;color:#6a5316;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #f0e2b4}
+.ann{background:var(--deep);color:#fff;text-align:center;font-size:13.5px;padding:9px 16px;letter-spacing:.2px}
+.ann b{font-weight:600}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:3px;text-transform:uppercase;font-weight:600;white-space:nowrap}
+.logo small{display:block;font-family:'Inter',sans-serif;font-size:9px;letter-spacing:4px;color:var(--mut);margin-top:-2px;font-weight:500}
+nav.main{display:flex;gap:26px;font-size:14.5px}
+nav.main a{padding:6px 0;border-bottom:1.5px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a.on{border-color:var(--deep)}
+nav.main a.sale{color:#a63a3a}
+.icons{display:flex;gap:6px;align-items:center}
+.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;position:relative;transition:.2s}
+.ib:hover{background:var(--blush)}
+.ib svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.6}
+.badge{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:var(--deep);color:#fff;font-size:11px;display:grid;place-items:center;padding:0 4px}
+.burger{display:none}
+.crumbs{font-size:13px;color:var(--mut);padding:18px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a:hover{color:var(--deep);text-decoration:underline}
+.stars{display:inline-flex;gap:1px;vertical-align:middle}
+.stars svg{width:15px;height:15px}
+.stars .f{fill:var(--star)}.stars .e{fill:#ddd5c8}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 28px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.3px;transition:.2s}
+.btn-p{background:var(--deep);color:#fff}.btn-p:hover{background:var(--deep-d);transform:translateY(-1px)}
+.btn-o{border:1.5px solid var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:13px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:120;max-width:92vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* drawer */
+.ov{position:fixed;inset:0;background:rgba(20,30,30,.45);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--bg);z-index:100;transform:translateX(100%);transition:.35s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:26px}
+.db{flex:1;overflow:auto;padding:8px 22px}
+.ci{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.ci img{width:72px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;background:var(--duck-l)}
+.ci b{font-weight:600;font-size:14.5px;display:block}.ci span{font-size:13px;color:var(--mut)}
+.ci .rm{font-size:12px;text-decoration:underline;color:var(--mut);margin-top:6px}
+.df{padding:18px 22px;border-top:1px solid var(--line)}
+.df .row{display:flex;justify-content:space-between;margin-bottom:12px;font-weight:600}
+.df .btn{width:100%}
+.df p{font-size:12.5px;color:var(--mut);margin-top:10px;text-align:center}
+.empty{padding:60px 0;text-align:center;color:var(--mut)}
+/* footer */
+footer{background:var(--ink);color:#d7dedc;margin-top:90px;padding:60px 0 30px}
+.fg{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px}
+footer h4{font-family:'Inter';font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#fff;margin-bottom:14px}
+footer li{list-style:none;margin:8px 0;font-size:14.5px}footer li a:hover{color:#fff;text-decoration:underline}
+footer .logo{color:#fff}.fn{font-size:14px;margin-top:14px;max-width:320px;color:#aebab8}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding-top:24px;border-top:1px solid #34403f}
+.pay span{border:1px solid #46524f;border-radius:6px;padding:5px 10px;font-size:12px;color:#c8d2d0}
+.copy{margin-top:20px;font-size:12.5px;color:#8a9795}
+@media(max-width:900px){
+.ax{display:none}.cols{gap:8px}.cs{width:40px;height:40px}
+.wrap{padding:0 18px}
+nav.main{display:none}.burger{display:grid}
+nav.main.open{display:flex;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 24px 22px;border-bottom:1px solid var(--line);gap:0}
+nav.main.open a{padding:14px 0;border-bottom:1px solid var(--line)}
+.logo{font-size:19px;letter-spacing:1.5px}.acct{display:none}.hd{gap:6px}
+.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}
+}
+
+.pdp{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;padding:22px 0 0;align-items:start}
+.gal{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;position:sticky;top:96px}
+.thumbs{display:flex;flex-direction:column;gap:10px;max-height:calc(100vh - 130px);overflow:auto;scrollbar-width:none}
+.thumbs::-webkit-scrollbar{display:none}
+.th{width:78px;aspect-ratio:2/3;border-radius:4px;overflow:hidden;border:1.5px solid transparent;opacity:.7;transition:.2s;flex:0 0 auto;background:var(--duck-l)}
+.th.on{border-color:var(--deep);opacity:1}.th img{width:100%;height:100%;object-fit:cover}
+.main-img{position:relative;aspect-ratio:2/3;background:var(--duck-l);border-radius:4px;overflow:hidden;cursor:zoom-in}
+.main-img img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.cnt-i{position:absolute;left:14px;bottom:14px;background:rgba(251,248,243,.92);border-radius:999px;font-size:12.5px;padding:4px 12px}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(251,248,243,.92);display:grid;place-items:center;z-index:2}
+.arrow svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:2}
+.arrow.l{left:12px}.arrow.r{right:12px}
+.info{padding-top:4px;min-width:0}
+.eyebrow{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--deep);font-weight:600}
+.info h1{font-size:clamp(38px,4.4vw,56px);margin:8px 0 12px}
+.rrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}
+.rrow a{text-decoration:underline;color:var(--mut)}
+.price{display:flex;align-items:baseline;gap:10px;margin:16px 0 4px}
+.price b{font-size:30px;font-weight:600}.price span{font-size:13px;color:var(--mut)}
+.stock{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ok);font-weight:500;margin:6px 0 20px}
+.stock i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(47,125,91,.15)}
+.lbl{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin:20px 0 10px}
+.lbl b{font-weight:600}.lbl button{text-decoration:underline;color:var(--deep);font-size:14px;min-height:44px}
+.cols{display:flex;gap:12px;flex-wrap:wrap}
+.cs{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);position:relative;display:block}
+.cs i{position:absolute;inset:4px;border-radius:50%}
+.cs.on{border-color:var(--deep);border-width:2px}
+.cs.off{opacity:.8}
+.sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.sz{min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:15px;transition:.15s}
+.sz:hover{border-color:var(--deep)}.sz.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.hint{font-size:13px;color:var(--mut);margin-top:10px;display:flex;gap:8px;align-items:center}
+.hint.err{color:#b23a3a;font-weight:500}
+.buy{display:flex;gap:10px;margin-top:22px}
+.buy .btn-p{flex:1;min-height:56px;font-size:16px}
+.wish{width:56px;height:56px;border:1.5px solid var(--line);border-radius:50%;display:grid;place-items:center;flex:0 0 auto}
+.wish svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.6}.wish.on svg{fill:#c4505a;stroke:#c4505a}
+.pay-line{font-size:12.5px;color:var(--mut);text-align:center;margin-top:12px}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0;padding:20px;background:var(--duck-l);border-radius:14px}
+.perks div{display:flex;gap:10px;font-size:13.5px;line-height:1.4}
+.perks svg{width:22px;height:22px;flex:0 0 22px;stroke:var(--deep);fill:none;stroke-width:1.6}
+.perks b{display:block;font-weight:600}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;cursor:pointer;font-weight:500;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:300;transition:.2s}
+details[open] summary::after{content:"\2212"}
+details .c{padding:0 0 20px;color:#3c4646;font-size:15px}
+details .c p+p{margin-top:10px}
+.sec{padding-top:80px}
+.sec h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px}
+.rv-top{display:grid;grid-template-columns:260px 1fr;gap:50px;align-items:start}
+.big{font-family:'Cormorant Garamond';font-size:76px;line-height:1}
+.bars div{display:grid;grid-template-columns:30px 1fr 34px;gap:10px;align-items:center;font-size:13px;margin:7px 0;color:var(--mut)}
+.bars i{height:7px;background:var(--line);border-radius:4px;overflow:hidden;position:relative}.bars i b{position:absolute;inset:0 auto 0 0;background:var(--star)}
+.rec{margin-top:16px;font-size:14px}
+.rvs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rv{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.rv h4{font-family:'Inter';font-size:15.5px;font-weight:600;margin:8px 0 6px}
+.rv p{font-size:14.5px;color:#3c4646}
+.rv .by{font-size:12.5px;color:var(--mut);margin-top:12px;display:flex;gap:10px;align-items:center}
+.rv .vb{color:var(--ok);font-weight:500}
+.sets{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.sc a.ph{display:block;position:relative;aspect-ratio:2/3;background:var(--duck-l);border-radius:4px;overflow:hidden}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}.sc:hover img{transform:scale(1.04)}
+.sc h3{font-family:'Inter';font-size:15px;font-weight:500;margin:12px 0 4px}
+.sc .rt{display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--mut)}.sc b{display:block;margin-top:4px;font-weight:600}
+.faq details .c{max-width:760px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(251,248,243,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;gap:12px;align-items:center;transform:translateY(110%);transition:.3s;backdrop-filter:blur(8px)}
+.sticky.on{transform:none}
+.sticky img{width:40px;aspect-ratio:2/3;object-fit:cover;border-radius:4px}
+.sticky .t{flex:1;min-width:0;font-size:13.5px;line-height:1.3}.sticky .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky .btn{min-height:48px;padding:0 22px}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-46%);width:min(520px,92vw);max-height:86vh;overflow:auto;background:var(--bg);border-radius:18px;padding:28px;z-index:110;opacity:0;pointer-events:none;transition:.3s}
+.modal.on{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.modal h3{font-size:32px;margin-bottom:6px}.modal p{font-size:14.5px;color:#3c4646;margin:8px 0}
+.modal ul{margin:12px 0 18px 18px;font-size:14.5px}.modal li{margin:6px 0}
+.mx{position:absolute;top:10px;right:10px}
+.lb{position:fixed;inset:0;background:rgba(15,22,22,.92);z-index:130;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}.lb img{max-height:92vh;max-width:92vw;object-fit:contain;border-radius:4px}
+.lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;background:#fff;font-size:22px}
+@media(max-width:1000px){
+.pdp{grid-template-columns:1fr;gap:26px}
+.gal{position:static;grid-template-columns:1fr}
+.thumbs{display:none}
+.main-img{aspect-ratio:auto;height:auto;background:none;cursor:default;overflow:visible}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;scrollbar-width:none;margin:0 -18px;padding:0 18px}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 86%;aspect-ratio:2/3;object-fit:cover;scroll-snap-align:center;border-radius:4px;background:var(--duck-l)}
+.arrow,.cnt-i{display:none}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:12px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--deep);width:20px;border-radius:4px}
+.sticky{display:flex}
+.rv-top{grid-template-columns:1fr;gap:26px}
+.rvs{grid-template-columns:1fr}
+.sets{grid-template-columns:repeat(2,1fr);gap:22px 12px}
+.perks{grid-template-columns:1fr}
+.sec{padding-top:60px}
+body{padding-bottom:70px}
+}
+@media(min-width:1001px){.slides{display:contents}.dots{display:none}}
+</style></head><body>
+<div class="sample-note">Design concept for Noblesse Oblige. Ratings, reviews and USD prices are sample placeholders. Product names, photos, sizes and policies come from your live store.</div>
+<div class="ann"><b>Order by 20 December</b> for delivery before Christmas<span class="ax"> &nbsp;·&nbsp; Free exchange if the size is wrong &nbsp;·&nbsp; 30-day returns</span></div>
+<header class="top"><div class="wrap hd">
+<button class="ib burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+<a class="logo" href="index.html">Noblesse Oblige<small>LINGERIE</small></a>
+<nav class="main" id="nav"><a href="collection.html" class="on">Shop</a><a href="collection.html">Collections</a><a href="collection.html">Christmas</a><a href="collection.html">About us</a><a href="collection.html">Outlet</a><a href="collection.html">Pre-spring 2027</a><a href="collection.html" class="sale">Sale</a></nav>
+<div class="icons"><button class="ib" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<button class="ib acct" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></button>
+<button class="ib" id="cartBtn" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="badge" id="cartN">0</span></button></div>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="collection.html">All products</a><span>/</span><a href="collection.html">Bralettes</a><span>/</span><span id="bcName">Luna Bralette Duck Egg</span></div>
+<section class="pdp">
+<div class="gal"><div class="thumbs" id="thumbs"></div>
+<div><div class="main-img" id="mainImg"><button class="arrow l" id="pv" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow r" id="nx" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cnt-i" id="cntI"></span><div class="slides" id="slides"></div></div><div class="dots" id="dots"></div></div></div>
+<div class="info">
+<div class="eyebrow">Luna collection</div>
+<h1 id="pName">Luna Bralette Duck Egg</h1>
+<div class="rrow"><span id="pStars"></span><b id="pRate">4.9</b><a href="#reviews" id="pCnt">128 reviews</a><span style="color:var(--mut)">·</span><span>100% would recommend</span></div>
+<div class="price"><b>$43</b><span>USD · sample price</span></div>
+<div class="stock"><i></i>In stock. Ships in 1-3 working days</div>
+<div class="lbl"><span><b>Colour:</b> <span id="cName">Duck Egg</span></span></div>
+<div class="cols" id="cols"></div>
+<div class="lbl"><span><b>Size</b></span><button id="sizeHelp">Size help</button></div>
+<div class="sizes" id="sizes" role="radiogroup" aria-label="Size"></div>
+<div class="hint" id="hint">Sizes XS to 4X. Wrong size? Free exchange.</div>
+<div class="buy"><button class="btn btn-p" id="add">Add to bag · $43</button><button class="wish" id="wish" aria-label="Save to wishlist"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.7-8 11-8 11z"/></svg></button></div>
+<p class="pay-line">Pay with Visa, Mastercard, Apple Pay, Google Pay, Klarna or Shop Pay</p>
+<div class="perks">
+<div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg><span><b>Delivery in 1-3 working days</b>Order by 20 December for Christmas</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5l2 2M20 12a8 8 0 01-14 5l-2-2M20 4v5h-5M4 20v-5h5"/></svg><span><b>30-day returns</b>Free exchange if the size is wrong</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><span><b>EU made</b>Small production runs</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.8 7.4L12 18l-6.6 4 1.8-7.4-5.7-5 7.5-.7z"/></svg><span><b>Rated 4.9 out of 5</b>10,000+ happy customers</span></div></div>
+<details open><summary>Description</summary><div class="c"><p>Soft colour, softer touch. Duck Egg gives Luna a spring-ready mood, while draped triangle cups and a flexible band offer comfort that moves. The silk-feel blend skims the body; recycled eyelash lace adds a delicate finish.</p><p>Style it with sheer layers or the matching camisole for a tonal set that reads effortless. Each piece is EU made, crafted in Europe in small production runs to ensure quality, precision, and responsible manufacturing.</p></div></details>
+<details><summary>Composition</summary><div class="c"><p>35% recycled polyester, 30% silk, 30% viscose, 5% polyamide.</p></div></details>
+<details><summary>Delivery</summary><div class="c"><p>Delivery in 1-3 working days. Order by 20 December for delivery before Christmas.</p></div></details>
+<details><summary>Returns and exchanges</summary><div class="c"><p>Easy returns within 30 days. If the size is wrong, exchanges are free.</p></div></details>
+</div></section>
+
+<section class="sec" id="reviews"><h2>Reviews</h2>
+<div class="rv-top"><div><div class="big">4.9</div><div style="margin:6px 0" id="rStars"></div><div style="font-size:14px;color:var(--mut)">Based on 128 sample reviews</div><div class="rec"><b>100%</b> would recommend</div><br><button class="btn btn-o" style="min-height:46px">Write a review</button></div>
+<div class="bars" id="bars"></div></div>
+<div class="rvs" style="margin-top:36px">
+<div class="rv"><span id="s1"></span><h4>Sample review title</h4><p>Sample review text. Real customer reviews from Okendo will appear here once connected.</p><div class="by"><span>Sample customer</span><span class="vb">Verified buyer</span></div></div>
+<div class="rv"><span id="s2"></span><h4>Sample review title</h4><p>Sample review text. Shoppers can filter by size and fit when real reviews are connected.</p><div class="by"><span>Sample customer</span><span class="vb">Verified buyer</span></div></div>
+</div></section>
+
+<section class="sec"><h2>Complete the set</h2><div class="sets" id="sets"></div></section>
+
+<section class="sec faq"><h2>Questions</h2>
+<details><summary>What sizes do you offer?</summary><div class="c"><p>XS, S, M, L, XL, 1X, 2X, 3X and 4X.</p></div></details>
+<details><summary>How fast is delivery?</summary><div class="c"><p>1-3 working days. Order by 20 December for delivery before Christmas.</p></div></details>
+<details><summary>Can I return or exchange it?</summary><div class="c"><p>Yes. Returns are accepted within 30 days, and exchanges are free if the size is wrong.</p></div></details>
+<details><summary>Where is it made?</summary><div class="c"><p>Every piece is made in Europe in small production runs.</p></div></details>
+</section>
+</main>
+<div class="sticky" id="sticky"><img id="stImg" alt=""><div class="t"><b>Luna Bralette Duck Egg</b>$43 · <span id="stSz">Select a size</span></div><button class="btn btn-p" id="stAdd">Add to bag</button></div>
+<div class="modal" id="modal" role="dialog" aria-label="Size help"><button class="ib mx" id="mClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button><h3>Size help</h3>
+<p>Luna Bralette comes in XS, S, M, L, XL, 1X, 2X, 3X and 4X.</p><ul><li>Wrong size? Exchanges are free.</li><li>Between two sizes? Pick the softer fit for a flexible band.</li><li>Returns accepted within 30 days.</li></ul><a class="btn btn-p" href="https://noblesseoblige-lingerie.com/en-int/pages/size-guide" target="_blank" rel="noopener">Open full size guide</a></div>
+<div class="lb" id="lb"><button aria-label="Close">&times;</button><img alt=""></div>
+
+<footer><div class="wrap"><div class="fg">
+<div><a class="logo" href="index.html">Noblesse Oblige</a><p class="fn">Lingerie made in Europe, in small production runs. Sizes XS to 4X.</p></div>
+<div><h4>Help</h4><ul><li><a href="https://noblesseoblige-lingerie.com/en-int/pages/size-guide" target="_blank" rel="noopener">Size guide</a></li><li><a href="#" >FAQ</a></li><li><a href="#">Delivery &amp; shipping</a></li><li><a href="#">Returns</a></li></ul></div>
+<div><h4>Shop</h4><ul><li><a href="collection.html">All products</a></li><li><a href="collection.html">Luna</a></li><li><a href="collection.html">Swan</a></li><li><a href="collection.html">Sale</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="#">About us</a></li><li><a href="#">Contact</a></li><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li></ul></div></div>
+<div class="pay"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>Google Pay</span><span>Shop Pay</span><span>Klarna</span><span>Bancontact</span></div>
+<p class="copy">Concept page prepared by Dallas Web Agency. Not the live store.</p></div></footer>
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag"><div class="dh"><h3>Your bag</h3><button class="ib" id="dClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+<div class="db" id="dBody"></div>
+<div class="df" id="dFoot" hidden><div class="row"><span>Subtotal</span><span id="dSub">$0</span></div><a class="btn btn-p" href="https://noblesseoblige-lingerie.com/en-int/collections/all-products" target="_blank" rel="noopener">Checkout</a><p>Sample bag for the concept. Free exchange if the size is wrong.</p></div></aside>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const CDN='https://noblesseoblige-lingerie.com/cdn/shop/files/';
+const img=(f,w)=>CDN+encodeURIComponent(f)+'?width='+(w||600);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function stars(r){let s='';for(let i=1;i<=5;i++){const f=r>=i-0.25?'f':'e';s+='<svg viewBox="0 0 24 24" class="'+f+'"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.8 7.4L12 18l-6.6 4 1.8-7.4-5.7-5 7.5-.7z"/></svg>'}return '<span class="stars" aria-hidden="true">'+s+'</span>'}
+let cart=[];try{cart=JSON.parse(localStorage.getItem('nol-cart')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('nol-cart',JSON.stringify(cart))}catch(e){}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2400)}
+function renderCart(){
+ $('#cartN').textContent=cart.reduce((a,c)=>a+c.q,0);
+ const b=$('#dBody');
+ if(!cart.length){b.innerHTML='<div class="empty">Your bag is empty.<br><br><a class="btn btn-o" href="collection.html">Start shopping</a></div>';$('#dFoot').hidden=true;return}
+ b.innerHTML=cart.map((c,i)=>'<div class="ci"><img src="'+img(c.a,200)+'" alt=""><div><b>'+c.t+'</b><span>Size '+c.s+' &nbsp;·&nbsp; Qty '+c.q+'</span><br><button class="rm" data-i="'+i+'">Remove</button></div><b>$'+(c.p*c.q)+'</b></div>').join('');
+ $('#dFoot').hidden=false;$('#dSub').textContent='$'+cart.reduce((a,c)=>a+c.p*c.q,0);
+ $$('.rm').forEach(x=>x.onclick=()=>{cart.splice(+x.dataset.i,1);save();renderCart()});
+}
+function addCart(p,size){
+ const k=cart.find(c=>c.h===p.h&&c.s===size);
+ if(k)k.q++;else cart.push({h:p.h,t:p.t,a:p.a,p:p.p,s:size,q:1});
+ save();renderCart();toast(p.t+' (size '+size+') added to your bag');
+}
+function drawer(on){$('#drawer').classList.toggle('on',on);$('#ov').classList.toggle('on',on)}
+$('#cartBtn').onclick=()=>drawer(true);$('#dClose').onclick=()=>drawer(false);$('#ov').onclick=()=>{drawer(false);if(window.closeModal)closeModal()};
+$('#burger').onclick=()=>$('#nav').classList.toggle('open');
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){drawer(false);if(window.closeModal)closeModal()}});
+renderCart();
+
+const P=[{"h":"luna-string-duck","t":"Luna String Duck Egg","p":38,"a":"Duck_egg.png","b":"noblesse_oblige_selection_lowres_unedited-555-ig-portrait-1080-1350_1.jpg","ty":"Strings","c":"Duck Egg","ck":"duck","r":4.7,"n":25},{"h":"cowl-neck-camisole-teal","t":"Luna Camisole Petrol","p":61,"a":"camisole1.png","b":"teal_cowl2_9fd8c4f4-42af-4296-9b7f-3bb1d1eaf15c.jpg","ty":"Camisoles","c":"Petrol","ck":"petrol","r":4.9,"n":52},{"h":"luna-short-duck","t":"Luna Short Duck Egg","p":49,"a":"ChatGPT_Image_Oct_5_2026_at_11_42_06_AM-5.png","b":"noblesse_oblige_selection_lowres_unedited-478-ig-portrait-1080-1350.jpg","ty":"Shorts","c":"Duck Egg","ck":"duck","r":4.6,"n":21},{"h":"luna-triangle-duck","t":"Luna Bralette Duck Egg","p":43,"a":"ChatGPT_Image_Oct_5_2026_at_01_25_47_PM-4.png","b":"vtora_slika_f24e13d9-21b3-49ab-bf73-b78638fc164a.jpg","ty":"Bralettes","c":"Duck Egg","ck":"duck","r":4.8,"n":44},{"h":"cowl-neck-camisole-duck","t":"Luna Camisole Duck Egg","p":61,"a":"duck_camisole.png","b":"duckegg_cami_08b120c0-dfa0-4633-97bc-1557a8601d54.jpg","ty":"Camisoles","c":"Duck Egg","ck":"duck","r":5.0,"n":13},{"h":"luna-short-teal","t":"Luna Short Petrol","p":49,"a":"ChatGPT_Image_Oct_14_2026_at_02_08_14_PM-2.png","b":"teal_cowl1_654ecd23-9c17-4b63-818e-1a3de0956409.jpg","ty":"Shorts","c":"Petrol","ck":"petrol","r":4.7,"n":40},{"h":"luna-long-romper-black","t":"Luna Long Romper Black","p":136,"a":"new_black_romper.png","b":"Noblessse_Oblige_Iris_Vermeij_filmlook-91_websize.jpg","ty":"Rompers","c":"Black","ck":"black","r":4.9,"n":63},{"h":"luna-bra-duck","t":"Luna Bra Duck Egg","p":61,"a":"Luna_duck_egg.png","b":"noblesse_oblige_selection_lowres_unedited-556-ig-portrait-1080-1350.jpg","ty":"Bras","c":"Duck Egg","ck":"duck","r":4.6,"n":32},{"h":"luna-short-nude","t":"Luna Short Nude","p":49,"a":"ChatGPT_Image_Oct_5_2026_at_11_42_07_AM-6.png","b":"noblesse_oblige_selection_lowres_unedited-410-ig-portrait-1080-1350.jpg","ty":"Shorts","c":"Nude","ck":"nude","r":4.8,"n":55},{"h":"luna-string-nude","t":"Luna String Nude","p":38,"a":"Nude.png","b":"noblesse_oblige_selection_lowres_unedited-459-ig-portrait-1080-1350.jpg","ty":"Strings","c":"Nude","ck":"nude","r":5.0,"n":24},{"h":"luna-triangle-nude","t":"Luna Bralette Nude","p":43,"a":"ChatGPT_Image_Oct_5_2026_at_01_25_46_PM-3.png","b":"Noblesse_0212_2_5ce03ee0-3790-4bb1-9527-703b89d8a442.jpg","ty":"Bralettes","c":"Nude","ck":"nude","r":4.7,"n":51},{"h":"lace-trimmed-halter-neck-short-romper-nude","t":"Luna Short Romper Nude","p":92,"a":"romper_nude.png","b":"nude-short-romper-3.png","ty":"Short Rompers","c":"Nude","ck":"nude","r":4.9,"n":16},{"h":"luna-shorts-polka-dot","t":"Luna Shorts Polka Dot","p":61,"a":"ChatGPT_Image_Oct_5_2026_at_12_07_41_PM.png","b":"","ty":"Shorts","c":"Polka Dot","ck":"dot","r":4.6,"n":43},{"h":"luna-long-romper-nude","t":"Luna Long Romper Nude","p":136,"a":"3_nude.png","b":"romper_long_back_nude.png","ty":"Rompers","c":"Nude","ck":"nude","r":4.8,"n":12},{"h":"swan-bralette-black","t":"Swan Bralette Black","p":60,"a":"ChatGPT_Image_Oct_5_2026_at_03_18_55_PM-1.png","b":"DSCF7329-ig-portrait-1080-1350_adb0ed49-f8fa-4937-b511-4838679491d3.jpg","ty":"Bralettes","c":"Black","ck":"black","r":5.0,"n":35},{"h":"cowl-neck-camisole-nude","t":"Luna Camisole Nude","p":61,"a":"Pink_satin_camisole_on_pure_white.png","b":"noblesse_oblige_selection_lowres_unedited-476-ig-portrait-1080-1350.jpg","ty":"Camisoles","c":"Nude","ck":"nude","r":4.7,"n":62},{"h":"mesh-large-white-polka-dot-on-black-mesh-top-copy","t":"Mesh Top Polka Dot","p":82,"a":"POLKALONGSLEEVE_WHITEBLACK_Front.png","b":"whitedotshopify1.jpg","ty":"Tops","c":"Polka Dot","ck":"dot","r":4.9,"n":27},{"h":"pin-dot-lace-trimmed-halter-satin-romper","t":"Swan Short Romper Black","p":110,"a":"swan_romper.png","b":"noblesse_oblige_selection_lowres_unedited-166-ig-portrait-1080-1350.jpg","ty":"Short Rompers","c":"Black","ck":"black","r":4.6,"n":54},{"h":"swan-long-romper","t":"Swan Romper Black","p":165,"a":"swan_long_romper.png","b":"noblesse_oblige_selection_lowres_unedited-184-ig-portrait-1080-1350.jpg","ty":"Rompers","c":"Black","ck":"black","r":4.8,"n":23},{"h":"luna-short-romper-polka-dot","t":"Luna Short Romper Polka Dot","p":110,"a":"2_polka_dot_romper.png","b":"52A0938.jpg","ty":"Short Rompers","c":"Polka Dot","ck":"dot","r":5.0,"n":46},{"h":"luna-short-romper-duck-egg","t":"Luna Short Romper Duck Egg","p":92,"a":"romper_duckegg.png","b":"Noblesse_0128.jpg","ty":"Short Rompers","c":"Duck Egg","ck":"duck","r":4.7,"n":15},{"h":"swan-panty-black","t":"Swan Panty Black","p":50,"a":"swan_brief.png","b":"","ty":"Briefs","c":"Black","ck":"black","r":4.9,"n":42},{"h":"long-open-leg-halter-neck-romper-petrol","t":"Luna Romper Petrol","p":136,"a":"4_petrol.png","b":"noblesse_oblige_selection_lowres_unedited-3-ig-portrait-1080-1350_1.jpg","ty":"Rompers","c":"Petrol","ck":"petrol","r":4.6,"n":7},{"h":"luna-robe-nude","t":"Luna Robe Nude","p":138,"a":"nuderobe.png","b":"ChatGPT_Image_Dec_9_2026_at_10_17_57_AM-1.png","ty":"Robes","c":"Nude","ck":"nude","r":4.8,"n":34}],IM=["ChatGPT_Image_Oct_5_2026_at_01_25_47_PM-4.png", "vtora_slika_f24e13d9-21b3-49ab-bf73-b78638fc164a.jpg", "triag_duck_3dd2c8da-6257-4e6a-9e22-f1d21cb8f73d.jpg", "triag_duck2_3a1b7f7d-d624-47a4-926a-7b25f6a17775.jpg", "Noblesse_0032_51a4a21f-06a1-4511-be5a-ab52a045fdcf.jpg", "Noblesse_0030.jpg", "Noblesse_0024.jpg", "Noblesse_0011.jpg", "Noblesse_0010.jpg", "Noblesse_0009_6de5e048-8309-44c4-b50c-24b9394b6b7d.jpg", "1C4A0367-ig-portrait-1080-1350.png"],NUDE=["ChatGPT_Image_Oct_5_2026_at_01_25_46_PM-3.png", "Noblesse_0212_2_5ce03ee0-3790-4bb1-9527-703b89d8a442.jpg"];
+const SIZES=['XS','S','M','L','XL','1X','2X','3X','4X'];
+const COLS=[['Duck Egg','#A9D0CA',1],['Nude','#E3C2AE',1],['Black','#1b1b1b'],['Chartreuse','#C8D43C'],['Navy','#1F2D4F'],['Hot Pink','#E6407F'],['Petrol','#1F5F63']];
+let cur='Duck Egg',imgs=IM,idx=0,size='';
+const base=P.find(p=>p.h==='luna-triangle-duck');
+const nudeP=P.find(p=>p.h==='luna-triangle-nude');
+$('#pStars').innerHTML=stars(4.9);$('#rStars').innerHTML=stars(4.9);$('#s1').innerHTML=stars(5);$('#s2').innerHTML=stars(5);
+$('#bars').innerHTML=[[5,88],[4,9],[3,2],[2,1],[1,0]].map(a=>'<div><span>'+a[0]+' ★</span><i><b style="width:'+a[1]+'%"></b></i><span>'+a[1]+'%</span></div>').join('');
+function draw(){
+ $('#slides').innerHTML=imgs.map((f,i)=>'<img src="'+img(f,i?900:1100)+'" alt="'+cur+' Luna Bralette, photo '+(i+1)+'" '+(i>1?'loading="lazy"':'')+' data-i="'+i+'">').join('');
+ $('#thumbs').innerHTML=imgs.map((f,i)=>'<button class="th'+(i===idx?' on':'')+'" data-i="'+i+'" aria-label="Photo '+(i+1)+'"><img src="'+img(f,160)+'" alt=""></button>').join('');
+ $('#dots').innerHTML=imgs.map((f,i)=>'<i class="'+(i===idx?'on':'')+'"></i>').join('');
+ show(idx,false);$('#stImg').src=img(imgs[0],120);
+}
+function show(i,scroll){
+ idx=(i+imgs.length)%imgs.length;
+ const wide=matchMedia('(min-width:1001px)').matches;
+ const sl=$$('#slides img');
+ if(wide){sl.forEach((im,k)=>im.style.display=k===idx?'block':'none');}
+ else if(scroll!==false){const t=sl[idx];$('#slides').scrollTo({left:t.offsetLeft-18,behavior:'smooth'})}
+ $$('.th').forEach((t,k)=>t.classList.toggle('on',k===idx));
+ $$('#dots i').forEach((d,k)=>d.classList.toggle('on',k===idx));
+ $('#cntI').textContent=(idx+1)+' / '+imgs.length;
+}
+$('#thumbs').onclick=e=>{const b=e.target.closest('.th');if(b)show(+b.dataset.i)};
+$('#pv').onclick=e=>{e.stopPropagation();show(idx-1)};$('#nx').onclick=e=>{e.stopPropagation();show(idx+1)};
+$('#slides').addEventListener('scroll',()=>{if(matchMedia('(min-width:1001px)').matches)return;const s=$$('#slides img');const x=$('#slides').scrollLeft+$('#slides').clientWidth/2;let k=0;s.forEach((im,j)=>{if(im.offsetLeft<=x)k=j});idx=k;$$('#dots i').forEach((d,j)=>d.classList.toggle('on',j===k))},{passive:true});
+$('#mainImg').onclick=e=>{if(e.target.closest('.arrow')||!matchMedia('(min-width:1001px)').matches)return;const l=$('#lb');l.querySelector('img').src=img(imgs[idx],1600);l.classList.add('on')};
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+document.addEventListener('keydown',e=>{if(!matchMedia('(min-width:1001px)').matches)return;if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+$('#cols').innerHTML=COLS.map(c=>c[2]?'<button class="cs'+(c[0]===cur?' on':'')+'" data-c="'+c[0]+'" title="'+c[0]+'" aria-label="'+c[0]+'"><i style="background:'+c[1]+'"></i></button>':'<a class="cs off" href="https://noblesseoblige-lingerie.com/en-int/collections/all-products" target="_blank" rel="noopener" title="'+c[0]+' (opens live store)" aria-label="'+c[0]+', opens live store"><i style="background:'+c[1]+'"></i></a>').join('');
+$('#cols').onclick=e=>{const b=e.target.closest('button.cs');if(!b)return;cur=b.dataset.c;imgs=cur==='Nude'?NUDE:IM;idx=0;$$('#cols .cs').forEach(x=>x.classList.toggle('on',x===b));
+ $('#cName').textContent=cur;const n='Luna Bralette '+cur;$('#pName').textContent=n;$('#bcName').textContent=n;$('.sticky .t b').textContent=n;document.title=n+' | Noblesse Oblige Lingerie (concept)';draw()};
+$('#sizes').innerHTML=SIZES.map(s=>'<button class="sz" role="radio" aria-checked="false" data-s="'+s+'">'+s+'</button>').join('');
+function setSize(s){size=s;$$('.sz').forEach(x=>{x.classList.toggle('on',x.dataset.s===s);x.setAttribute('aria-checked',x.dataset.s===s)});$('#stSz').textContent='Size '+s;$('#hint').className='hint';$('#hint').textContent='Size '+s+' selected. Ships in 1-3 working days.'}
+$('#sizes').onclick=e=>{const b=e.target.closest('.sz');if(b)setSize(b.dataset.s)};
+function buy(){
+ if(!size){$('#hint').className='hint err';$('#hint').textContent='Please choose a size first.';$('#sizes').scrollIntoView({behavior:'smooth',block:'center'});return}
+ const p=cur==='Nude'?nudeP:base;addCart({h:p.h,t:'Luna Bralette '+cur,a:imgs[0],p:43},size);$('#toast').classList.remove('on');drawer(true);
+}
+$('#add').onclick=buy;$('#stAdd').onclick=buy;
+$('#wish').onclick=()=>{$('#wish').classList.toggle('on');toast($('#wish').classList.contains('on')?'Saved to your wishlist':'Removed from your wishlist')};
+function openModal(){$('#modal').classList.add('on');$('#ov').classList.add('on')}
+window.closeModal=()=>{$('#modal').classList.remove('on');if(!$('#drawer').classList.contains('on'))$('#ov').classList.remove('on')};
+$('#sizeHelp').onclick=openModal;$('#mClose').onclick=closeModal;
+const sets=['luna-camisole-duck','luna-short-duck','luna-string-duck','luna-short-nude'].map(x=>({'luna-camisole-duck':'cowl-neck-camisole-duck','luna-short-duck':'luna-short-duck','luna-string-duck':'luna-string-duck','luna-short-nude':'luna-short-nude'}[x])).map(h=>P.find(p=>p.h===h));
+$('#sets').innerHTML=sets.map(p=>'<article class="sc"><a class="ph" href="https://noblesseoblige-lingerie.com/en-int/products/'+p.h+'" target="_blank" rel="noopener"><img loading="lazy" src="'+img(p.a,500)+'" alt="'+p.t+'"></a><h3>'+p.t+'</h3><div class="rt">'+stars(p.r)+'<span>'+p.r.toFixed(1)+' ('+p.n+')</span></div><b>$'+p.p+'</b></article>').join('');
+new IntersectionObserver(es=>es.forEach(en=>$('#sticky').classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0)),{threshold:0}).observe($('#add'));
+addEventListener('resize',()=>show(idx,false));
+draw();
+</script></body></html>
