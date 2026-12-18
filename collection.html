@@ -142,18 +142,59 @@ select.sort{min-height:44px;border:1.5px solid var(--line);border-radius:999px;b
 }
 .qbtn{display:none;width:100%;min-height:44px;margin-top:10px;border:1.5px solid var(--ink);border-radius:999px;font-size:13.5px;font-weight:600;align-items:center;justify-content:center}
 .card.qo .qbtn{background:var(--ink);color:#fff}
+.logo img{height:42px;width:auto}footer .logo img{filter:brightness(0) invert(1)}@media(max-width:900px){.logo img{height:30px}}
+.hero{position:relative;background:var(--blush);color:var(--ink)}
+.hs-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hs-track::-webkit-scrollbar{display:none}
+.hs{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(560px,72vh)}
+.hs.s1{background:#F0E3DA}.hs.s2{background:#DCEBE8}.hs.s3{background:#1F4F50;color:#fff}.hs.s4{background:#1d2424;color:#fff}
+.hs-txt{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:48px 48px 84px max(28px,calc((100vw - 1304px)/2))}
+.hs-tag{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;opacity:.8}
+.hs h2{font-size:clamp(38px,5vw,68px);max-width:520px}
+.hs p{max-width:440px;font-size:16.5px}
+.hs.s3 .btn-p,.hs.s4 .btn-p{background:#fff;color:var(--ink)}
+.hs-img{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hs-img img{width:100%;height:100%;min-height:0;object-fit:cover}
+.hs-arrow{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:rgba(251,248,243,.94);display:grid;place-items:center;z-index:3;transition:.2s}
+.hs-arrow:hover{background:#fff}.hs-arrow svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:2}
+.hs-arrow.l{left:16px}.hs-arrow.r{right:16px}
+.hs-ctrl{position:absolute;left:max(28px,calc((100vw - 1304px)/2));bottom:18px;display:flex;align-items:center;gap:10px;z-index:3;color:var(--ink)}
+.hero.dk .hs-ctrl{color:#fff}
+.hs-play{width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center}
+.hs-dots{display:flex}
+.hs-dots button{height:44px;width:38px;position:relative}
+.hs-dots button::after{content:"";position:absolute;left:3px;right:3px;top:20px;height:4px;border-radius:2px;background:currentColor;opacity:.3;transition:.3s}
+.hs-dots button.on::after{opacity:1}
+#grid{scroll-margin-top:150px}
+@media(max-width:760px){
+.hs{grid-template-columns:1fr;min-height:0}
+.hs-img{order:-1;height:260px}
+.hs-txt{padding:26px 18px 80px}
+.hs-arrow{display:none}
+.hs-ctrl{left:8px}
+}
 </style></head><body>
 <div class="sample-note">Design concept for Noblesse Oblige. Ratings, reviews and USD prices are sample placeholders. Product names, photos, sizes and policies come from your live store.</div>
 <div class="ann"><b>Order by 20 December</b> for delivery before Christmas<span class="ax"> &nbsp;·&nbsp; Free exchange if the size is wrong &nbsp;·&nbsp; 30-day returns</span></div>
 <header class="top"><div class="wrap hd">
 <button class="ib burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
-<a class="logo" href="index.html">Noblesse Oblige<small>LINGERIE</small></a>
+<a class="logo" href="index.html"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/37958.png?width=400" alt="Noblesse Oblige Lingerie" width="193" height="40"></a>
 <nav class="main" id="nav"><a href="collection.html" class="on">Shop</a><a href="collection.html">Collections</a><a href="collection.html">Christmas</a><a href="collection.html">About us</a><a href="collection.html">Outlet</a><a href="collection.html">Pre-spring 2027</a><a href="collection.html" class="sale">Sale</a></nav>
 <div class="icons"><button class="ib" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
 <button class="ib acct" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></button>
 <button class="ib" id="cartBtn" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="badge" id="cartN">0</span></button></div>
 </div></header>
 
+<section class="hero" aria-roledescription="carousel" aria-label="Featured offers">
+<div class="hs-track" id="hsTrack">
+<article class="hs s1" role="group" aria-roledescription="slide" aria-label="1 of 4"><div class="hs-txt"><span class="hs-tag">Christmas</span><h2>Order by 20 December for Christmas delivery</h2><p>Delivery in 1-3 working days. Free exchange if the size is wrong.</p><a class="btn btn-p" href="#grid">Shop now</a></div><div class="hs-img"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/noblesse_oblige_selection_lowres_unedited-476-ig-portrait-1080-1350.jpg?width=900" alt=""><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/noblesse_oblige_selection_lowres_unedited-410-ig-portrait-1080-1350.jpg?width=900" alt=""></div></article>
+<article class="hs s2" role="group" aria-roledescription="slide" aria-label="2 of 4"><div class="hs-txt"><span class="hs-tag">Pre-spring 2027</span><h2>Early bird: 20% off</h2><p>Pre-spring 2027 is open. Use code EARLYBIRD20 at checkout.</p><a class="btn btn-p" href="#grid">Shop Pre-spring 2027</a></div><div class="hs-img"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/Noblesse_0128.jpg?width=900" alt="" loading="lazy"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/vtora_slika_f24e13d9-21b3-49ab-bf73-b78638fc164a.jpg?width=900" alt="" loading="lazy"></div></article>
+<article class="hs s3 dark" role="group" aria-roledescription="slide" aria-label="3 of 4"><div class="hs-txt"><span class="hs-tag">The Luna Collection</span><h2>Soft colour, softer touch</h2><p>Draped cups, silk-feel fabric and recycled eyelash lace. EU made in small production runs.</p><a class="btn btn-p" href="#grid">Shop Luna</a></div><div class="hs-img"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/teal_cowl1_654ecd23-9c17-4b63-818e-1a3de0956409.jpg?width=900" alt="" loading="lazy"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/teal_cowl2_9fd8c4f4-42af-4296-9b7f-3bb1d1eaf15c.jpg?width=900" alt="" loading="lazy"></div></article>
+<article class="hs s4 dark" role="group" aria-roledescription="slide" aria-label="4 of 4"><div class="hs-txt"><span class="hs-tag">Swan</span><h2>Swan in black</h2><p>Bralette, panty and rompers in black.</p><a class="btn btn-p" href="#grid">Shop Swan</a></div><div class="hs-img"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/noblesse_oblige_selection_lowres_unedited-166-ig-portrait-1080-1350.jpg?width=900" alt="" loading="lazy"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/noblesse_oblige_selection_lowres_unedited-184-ig-portrait-1080-1350.jpg?width=900" alt="" loading="lazy"></div></article>
+</div>
+<button class="hs-arrow l" id="hsPrev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="hs-arrow r" id="hsNext" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="hs-ctrl"><button class="hs-play" id="hsPlay" aria-label="Pause slideshow"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg></button><div class="hs-dots" id="hsDots"></div></div>
+</section>
 <main class="wrap">
 <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>All products</span></div>
 <div class="chd"><h1>All products</h1><p>Luna, Swan and more. EU made in small production runs. Sizes XS to 4X.</p>
@@ -171,7 +212,7 @@ select.sort{min-height:44px;border:1.5px solid var(--line);border-radius:999px;b
 </main>
 
 <footer><div class="wrap"><div class="fg">
-<div><a class="logo" href="index.html">Noblesse Oblige</a><p class="fn">Lingerie made in Europe, in small production runs. Sizes XS to 4X.</p></div>
+<div><a class="logo" href="index.html"><img src="https://noblesseoblige-lingerie.com/cdn/shop/files/37958.png?width=400" alt="Noblesse Oblige Lingerie" width="193" height="40"></a><p class="fn">Lingerie made in Europe, in small production runs. Sizes XS to 4X.</p></div>
 <div><h4>Help</h4><ul><li><a href="https://noblesseoblige-lingerie.com/en-int/pages/size-guide" target="_blank" rel="noopener">Size guide</a></li><li><a href="#" >FAQ</a></li><li><a href="#">Delivery &amp; shipping</a></li><li><a href="#">Returns</a></li></ul></div>
 <div><h4>Shop</h4><ul><li><a href="collection.html">All products</a></li><li><a href="collection.html">Luna</a></li><li><a href="collection.html">Swan</a></li><li><a href="collection.html">Sale</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="#">About us</a></li><li><a href="#">Contact</a></li><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li></ul></div></div>
@@ -249,4 +290,21 @@ $('#grid').onclick=e=>{
  if(e.target.closest('.qbtn')){$$('.card.qo').forEach(x=>x!==c&&x.classList.remove('qo'));c.classList.toggle('qo')}
 };
 render();
-</script></body></html>
+(function(){
+ const tr=$('#hsTrack'),sl=[...tr.children],hero=$('.hero'),dots=$('#hsDots');let i=0,timer,paused=false;
+ const PAUSE='<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>',PLAY='<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg>';
+ const rm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+ dots.innerHTML=sl.map((s,k)=>'<button aria-label="Go to slide '+(k+1)+'"></button>').join('');
+ function mark(k){i=k;[...dots.children].forEach((d,j)=>{d.classList.toggle('on',j===k);d.setAttribute('aria-current',j===k)});hero.classList.toggle('dk',sl[k].classList.contains('dark'))}
+ function go(k){k=(k+sl.length)%sl.length;tr.scrollTo({left:k*tr.clientWidth,behavior:rm()?'auto':'smooth'});mark(k)}
+ tr.addEventListener('scroll',()=>{clearTimeout(tr._t);tr._t=setTimeout(()=>{const k=Math.round(tr.scrollLeft/tr.clientWidth);if(k!==i)mark(k)},80)},{passive:true});
+ function stop(){clearInterval(timer)}
+ function start(){stop();if(!paused&&!rm())timer=setInterval(()=>go(i+1),6500)}
+ dots.onclick=e=>{const b=e.target.closest('button');if(b){go([...dots.children].indexOf(b));start()}};
+ $('#hsPrev').onclick=()=>{go(i-1);start()};$('#hsNext').onclick=()=>{go(i+1);start()};
+ $('#hsPlay').onclick=()=>{paused=!paused;$('#hsPlay').setAttribute('aria-label',paused?'Play slideshow':'Pause slideshow');$('#hsPlay').innerHTML=paused?PLAY:PAUSE;paused?stop():start()};
+ hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',start);hero.addEventListener('focusin',stop);hero.addEventListener('focusout',start);
+ addEventListener('resize',()=>tr.scrollTo({left:i*tr.clientWidth}));
+ mark(0);start();
+})();
+</script><script>window.IMP=[{s:'.hero',t:'Hero slider with the live offers',n:'The collection page opens straight into a product grid with no offers or context.',c:'One hero with the Christmas cut-off, the early bird code, Luna and Swan. Swipe or auto-play, with pause.',w:'Shoppers see the deadline and the discount before they scroll, so more of them keep going into the grid.'},{s:'#types',t:'One-tap product types',n:'Filters sit behind dropdowns and need an Apply button.',c:'Product types as chips. Tap once and the grid updates instantly.',w:'Fewer steps to the right product, especially on a phone.'},{s:'#sws',t:'Real colour swatches',n:'Colour is shown as text links under the products.',c:'Colour dots in the filter bar and a colour label on every card.',w:'This range is shopped by colour (Duck Egg, Petrol, Nude), so colour should be visual.'},{s:'.bar',t:'Sort and count always in reach',n:'Sorting lives inside the filter panel, across four numbered pages.',c:'A sticky bar keeps sort and the result count in view while you scroll.',w:'Shoppers can re-sort at any point without scrolling back to the top.'},{s:'#grid .card',t:'Ratings on every product',n:'Only 1 of 87 products shows a rating.',c:'Stars and review count on every card (sample numbers in this concept).',w:'Social proof at the moment of choice. The store already advertises a 4.9 average, so show it.'},{s:'#grid .card .pw',t:'Second photo and quick add',n:'Cards show one photo and a Quick buy button.',c:'A second photo on hover and a quick add with a size picker.',w:'Shoppers see the fit on the model and can add to the bag without leaving the page.'},{s:'.more',t:'Progress instead of page numbers',n:'Numbered pages 1 to 4 with a Next link.',c:'A progress bar (24 of 87) and one clear View all button.',w:'Shows how much is left and keeps people moving.'},{s:'.trust',t:'Trust strip under the products',n:'Delivery and returns only appear in the announcement bar and footer.',c:'Delivery time, 30-day returns, EU made and the 4.9 rating, right below the products.',w:'Answers last-minute doubts exactly where shoppers decide.'},{s:'.crumbs',t:'Breadcrumbs',n:'No breadcrumb trail.',c:'Home / All products at the top of the page.',w:'An easy way back, and a clearer structure for Google.'}];</script><script src="imp.js"></script></body></html>
